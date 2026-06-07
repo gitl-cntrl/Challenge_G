@@ -26,7 +26,7 @@ The platform's logic and advice are driven by a simulated network of 5 cooperati
 To run the application locally, you must launch the Vite development server to compile and preview the code.
 
 ### Step 1: Install Dependencies
-Open your terminal in the root directory (`C:\Users\borin\Documents\skillbridge-ai-source`) and run:
+Open your terminal in the root directory and run:
 ```bash
 npm install
 ```
